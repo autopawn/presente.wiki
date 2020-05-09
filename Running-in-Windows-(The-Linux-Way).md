@@ -3,20 +3,20 @@
 ## Instalar Windows Subsystem for Linux
 
 - Buscar "Turn Windows features on or off"
-![](https://imgur.com/trszliR)
+![](https://i.imgur.com/trszliR.png =320x180)
 
 - Marcar la casilla "Windows Subsystem for Linux"
-![](https://imgur.com/QxUEfcc)
+![](https://i.imgur.com/QxUEfcc.png =320x180)
 
 - Reiniciar si es necesario
 
 - Ir a la Microsoft Store y buscar "Ubuntu"
-![](https://imgur.com/U5RVPLd)
+![](https://i.imgur.com/U5RVPLd.png =320x180)
 
 - Instalar "Ubuntu 18.04 LTS" e iniciarlo
 
 - Crear usuario y contraseña
-![](https://imgur.com/hadFxsi)
+![](https://i.imgur.com/hadFxsi.png =320x180)
 
 - Actualizar el subsystem
 
@@ -27,7 +27,7 @@ sudo apt upgrade -y
 ## Instalando X Server en Windows
 
 - Ir al siguiente enlace [https://sourceforge.net/projects/vcxsrv/](vcxsrv)
-![](https://imgur.com/Q6ajmp4)
+![](https://i.imgur.com/Q6ajmp4.png =320x180)
 
 - Descargar VcXsrv (En caso de que el mirror este caido, puede buscar en la pestaña "Files" una versión anterior)
 
@@ -56,7 +56,7 @@ cd Build
 ```bash
 git clone https://github.com/raysan5/raylib.git raylib
 ```
-![](https://imgur.com/27T5YP9)
+![](https://i.imgur.com/27T5YP9.png =320x180)
 
 - Compilar e instalar raylib
 
@@ -65,7 +65,7 @@ cd raylib/src/
 make PLATFORM=PLATFORM_DESKTOP RAYLIB_LIBTYPE=SHARED
 sudo make install RAYLIB_LIBTYPE=SHARED
 ```
-![](https://imgur.com/yyuv6ug)
+![](https://i.imgur.com/yyuv6ug.png =320x180)
 
 
 ## Preparando el proyecto
@@ -76,7 +76,7 @@ sudo make install RAYLIB_LIBTYPE=SHARED
 ```bash
 git clone https://github.com/autopawn/presente.git
 ```
-![](https://imgur.com/Z9c6lyP)
+![](https://i.imgur.com/Z9c6lyP.png =320x180)
 
 - Compilar el proyecto
 
@@ -84,21 +84,21 @@ git clone https://github.com/autopawn/presente.git
 cd presente/
 make
 ``` 
-![](https://imgur.com/TbdSLvC)
+![](https://i.imgur.com/TbdSLvC.png =320x180)
 
 ## Ejecutando el proyecto
 
 - Abrir "VcXsrv"
-![](https://imgur.com/ZYOatF0)
+![](https://i.imgur.com/ZYOatF0.png =320x180)
 
 - Seleccionar "Multiple Windows"
-![](https://imgur.com/lQCznwW)
+![](https://i.imgur.com/lQCznwW.png =320x180)
 
 - Seleccionar "Start no client"
-![](https://imgur.com/zyKRvmE)
+![](https://i.imgur.com/zyKRvmE.png =320x180)
 
 - Desmarcar la casilla "Native OpenGL"
-![](https://imgur.com/eCwrU8a)
+![](https://i.imgur.com/eCwrU8a.png =320x180)
 
 - Apretar "Finish"
 
@@ -116,4 +116,4 @@ export DISPLAY=:0
 ```bash
 ./bin/presente
 ```
-![](https://imgur.com/E47H7Rf)
+![](https://i.imgur.com/E47H7Rf.png =320x180)
