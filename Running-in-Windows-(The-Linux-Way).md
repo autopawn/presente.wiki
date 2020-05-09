@@ -122,7 +122,7 @@ make
 ```bash
 export DISPLAY=:0
 ```
-*Al iniciar X server se puede definir el número del DISPLAY, por defecto es 0, pero lo puede cambiar en caso de tener multiples pantallas.
+*Al iniciar X server se puede definir la id del DISPLAY, por defecto es 0, pero lo puede cambiar en caso de tener múltiples pantallas.
 
 - Ejecutar el proyecto
 
@@ -131,3 +131,13 @@ export DISPLAY=:0
 ```
 
 ![](https://i.imgur.com/E47H7Rf.png)
+
+## (EXTRA) Acceder al sistema de archivos de Windows
+
+Como probablemente su editor de texto esté instalado en Windows, es conveniente que sus archivos se encuentren en algún lugar reconocible como "Documents" o "Desktop", para trabajar en el sistema de archivos de Windows con el subsystem debe ejecutar el siguiente comando:
+
+```bash
+cd /mnt/c/Users/nombre_de_usuario_de_windows/Desktop/
+```
+
+Donde debe reemplazar `nombre_de_usuario_de_windows` por su nombre de usuario.
