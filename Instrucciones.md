@@ -40,7 +40,7 @@ Donde `n` es el número de personas que entregó la misma feature.
 
 * ¿Debo entregar el código en moodle?
 
-   No, la entrega es por GitHub.
+   No, la entrega es por GitHub mediante una Pull Request.
 
 * ¿Puedo cambiar de feature?
 
