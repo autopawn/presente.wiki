@@ -18,8 +18,8 @@ Usted como estudiante de lenguajes de programación ha sido elegido para complet
 - Revisar las features propuestas
 - Elegir una feature y asignarse la `Issue` correspondiente
 ![](https://i.imgur.com/n0enKLK.png)
-- Hacer una Pull Request en GitHub una vez haya programado la feature
-- **Recuerde colocar su Nombre y ROL en la descripción de la feature**.
+- Hacer una *pull request* en GitHub una vez haya programado la feature
+- **Recuerde colocar su Nombre y ROL en la descripción de la pull request**.
 
 ## Nota
 
