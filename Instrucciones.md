@@ -16,8 +16,8 @@ Usted como estudiante de lenguajes de programación ha sido elegido para complet
 - Entrar a la sección `Issues` del proyecto
 ![](https://i.imgur.com/Tnbgjqx.png)
 - Revisar las features propuestas
-- Elegir una feature y asignarse la `Issue` correspondiente
-![](https://i.imgur.com/n0enKLK.png)
+- Elegir una feature y comentar su interés en la `Issue` correspondiente
+- Los profesores le asignaran la `Issue` en la cual haya comentado
 - Hacer una *pull request* en GitHub una vez haya programado la feature
 - **Recuerde colocar su Nombre y ROL en la descripción de la pull request**.
 
